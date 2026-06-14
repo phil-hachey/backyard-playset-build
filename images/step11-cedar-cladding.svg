@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300" font-family="Arial, sans-serif">
   <rect width="480" height="300" fill="#f9f7f4"/>
   <rect x="0" y="0" width="480" height="40" fill="#1a1a1a"/>
-  <text x="240" y="26" text-anchor="middle" fill="white" font-size="14" font-weight="bold">STEP 11 — Cedar Cladding</text>
+  <text x="240" y="26" text-anchor="middle" fill="white" font-size="14" font-weight="bold">STEP 10 — Cedar Cladding</text>
   <text x="240" y="56" text-anchor="middle" fill="#555" font-size="11" font-style="italic">Wall elevation — outside face, work bottom to top</text>
   <rect x="60" y="260" width="280" height="12" fill="#d4a843" rx="1"/>
   <text x="200" y="284" text-anchor="middle" fill="#555" font-size="10">deck surface</text>

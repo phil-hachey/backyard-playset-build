@@ -15,8 +15,7 @@ Full lumber and materials list organized by build phase.
 
 | Item | Size | Qty | Length (ft) | Total Lin Ft | Treatment | Notes |
 |------|------|-----|-------------|--------------|-----------|-------|
-| Corner posts (4x) | 4×4 | 4 | 8 | 32 | 🔴 ACQ Treated | Set 36–42" deep in concrete (NB frost depth). Critical structural element. |
-| Cross-brace posts (2x) | 4×4 | 2 | 8 | 16 | 🔴 ACQ Treated | Diagonal knee braces under deck for sway resistance. |
+| Corner posts (4x) | 4×4 | 4 | 10 | 40 | 🔴 ACQ Treated | Full 10 ft — sit in deck blocks, extend past deck level to serve as railing posts. No cutting needed. |
 | Diagonal bracing | 2×4 | 4 | 6 | 24 | 🟢 Untreated SPF | X-brace below deck between posts. Do not skip — resists sway. |
 
 ---
@@ -25,8 +24,7 @@ Full lumber and materials list organized by build phase.
 
 | Item | Size | Qty | Length (ft) | Total Lin Ft | Treatment | Notes |
 |------|------|-----|-------------|--------------|-----------|-------|
-| Rim joists – long sides | 2×6 | 2 | 10 | 20 | 🟢 Untreated SPF | Outer frame, long axis. |
-| Rim joists – short sides | 2×6 | 2 | 10 | 20 | 🟢 Untreated SPF | Outer frame, short axis. |
+| Rim joists | 2×6 | 4 | 10 | 40 | 🟢 Untreated SPF | Bolt directly to posts. Pick one pair as joist-bearing sides and hang interior joists off those with hangers. |
 | Interior joists | 2×6 | 5 | 9 | 45 | 🟢 Untreated SPF | 16" OC spacing across the deck frame. |
 
 ---
@@ -44,7 +42,7 @@ Full lumber and materials list organized by build phase.
 
 | Item | Size | Qty | Length (ft) | Total Lin Ft | Treatment | Notes |
 |------|------|-----|-------------|--------------|-----------|-------|
-| Railing corner posts | 4×4 | 4 | 4 | 16 | 🟢 Untreated SPF | Bolt to outside of rim joist. Min 38" above deck. |
+| ~~Railing corner posts~~ | — | — | — | — | — | Eliminated — corner posts run full height and serve as railing posts. |
 | Top & bottom rails | 2×4 | 8 | 10 | 80 | 🟢 Untreated SPF | Top rail level, bottom rail 3–4" off deck. |
 | Balusters | 2×2 | 36 | 3 | 108 | 🟢 Untreated SPF | Max 4" gap. Use a 4" spacer block for consistency. |
 
@@ -54,10 +52,11 @@ Full lumber and materials list organized by build phase.
 
 | Item | Size | Qty | Length (ft) | Total Lin Ft | Treatment | Notes |
 |------|------|-----|-------------|--------------|-----------|-------|
-| Wall studs | 2×4 | 24 | 4 | 96 | 🟢 Untreated SPF | 16" OC, 4 walls of cabin. Build flat on deck then tilt up. |
-| Door header | 2×6 | 1 | 4 | 4 | 🟢 Untreated SPF | Double trimmer studs each side of door opening. |
+| Wall studs – front & sides | 2×4 | 18 | 6 | 108 | 🟢 Untreated SPF | 16" OC. Build flat on deck then tilt up. Gives ~5'9" interior headroom. 2×3 also works — walls are non-structural. |
+| Wall studs – back wall | 2×4 | 6 | 8 | 48 | 🟢 Untreated SPF | Cut to ~7'4" — back wall is taller to create roof slope. 2×3 also works. |
+| Door header | 2×4 | 1 | 4 | 4 | 🟢 Untreated SPF | Double trimmer studs each side of door opening. Not load-bearing — 2×4 is sufficient. |
 | Window frame | 2×4 | 4 | 3 | 12 | 🟢 Untreated SPF | Sill + cripple studs above and below window. |
-| Cedar cladding boards | 1×6 cedar | 40 | 4 | 160 | 🟤 Cedar | Lap 1" over board below. Start at bottom, pre-drill all holes. |
+| Cedar cladding boards | 1×6 cedar | 60 | 4 | 240 | 🟤 Cedar | Lap 1" over board below. Start at bottom, pre-drill all holes. Qty increased for taller walls. |
 
 ---
 
@@ -89,12 +88,13 @@ Full lumber and materials list organized by build phase.
 
 | Item | Qty | Notes |
 |------|-----|-------|
-| 3/8" galvanized carriage bolts, 4" | 24 | Beam-to-post + railing post connections |
+| 3/8" galvanized carriage bolts, 6" | 24 | Rim joist-to-post + railing post connections (1.5" joist + 3.5" post = needs 6") |
 | 3/8" galvanized washers + nuts | 24 | Paired with above |
 | Simpson LUS26 joist hangers | 10 | One per interior joist |
 | 3" structural screws (exterior) | 200 | General framing + bracing |
 | 1-5/8" deck screws | 300 | Decking + cedar cladding |
-| Concrete (60 lb bags) | 8 | 1–2 bags per post hole |
+| Precast deck blocks (4×4 notch) | 4 | One per corner post |
+| Crushed gravel (3/4" clear) | ~0.5 yd³ | 4–6" compacted bed under each block |
 | Exterior end-grain sealer | 1 qt | Every cut end |
 | Exterior stain/finish | 2 gal | 2 coats all exposed wood |
 

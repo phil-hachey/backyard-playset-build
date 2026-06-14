@@ -2,7 +2,7 @@
 
 A DIY raised fort playset for kids ages 7 & 10.
 
-**Specs:** ~10×10 ft footprint · 5 ft deck height · 9 ft slide (35°) · 30 in climbing wall (75°) · Enclosed cabin + open porch
+**Specs:** ~10×10 ft footprint · 5 ft deck height · ~5'9" cabin headroom · 9 ft slide (35°) · 30 in climbing wall (75°) · Enclosed cabin + open porch
 
 **Approach:** ACQ treated posts only — untreated SPF framing + cedar cladding everywhere else to keep costs down.
 
@@ -29,7 +29,7 @@ A DIY raised fort playset for kids ages 7 & 10.
 | Access | Climbing wall up / slide down |
 | Railing height | 38 in min (Canadian code) |
 | Baluster spacing | 4 in max (safety critical) |
-| Post depth | 36–42 in (NB frost depth) |
+| Foundation | Precast deck blocks on compacted gravel (seasonal releveling expected) |
 
 ---
 

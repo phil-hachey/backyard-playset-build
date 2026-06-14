@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300" font-family="Arial, sans-serif">
   <rect width="480" height="300" fill="#f9f7f4"/>
   <rect x="0" y="0" width="480" height="40" fill="#1a1a1a"/>
-  <text x="240" y="26" text-anchor="middle" fill="white" font-size="14" font-weight="bold">STEP 7 — Install Deck Boards</text>
+  <text x="240" y="26" text-anchor="middle" fill="white" font-size="14" font-weight="bold">STEP 6 — Install Deck Boards</text>
   <line x1="138" y1="100" x2="138" y2="244" stroke="#c4972a" stroke-width="8"/>
   <line x1="206" y1="100" x2="206" y2="244" stroke="#c4972a" stroke-width="8"/>
   <line x1="274" y1="100" x2="274" y2="244" stroke="#c4972a" stroke-width="8"/>

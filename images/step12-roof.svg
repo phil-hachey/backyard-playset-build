@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320" font-family="Arial, sans-serif">
   <rect width="480" height="320" fill="#f9f7f4"/>
   <rect x="0" y="0" width="480" height="40" fill="#1a1a1a"/>
-  <text x="240" y="26" text-anchor="middle" fill="white" font-size="14" font-weight="bold">STEP 12 — Roof Structure &amp; Shingles</text>
+  <text x="240" y="26" text-anchor="middle" fill="white" font-size="14" font-weight="bold">STEP 11 — Roof Structure &amp; Shingles</text>
   <rect x="80" y="130" width="20" height="120" fill="#c4972a" rx="1"/>
   <rect x="340" y="160" width="20" height="90" fill="#c4972a" rx="1"/>
   <text x="70" y="125" fill="#555" font-size="9">back wall</text>

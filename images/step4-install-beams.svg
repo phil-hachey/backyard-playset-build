@@ -1,32 +1,71 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320" font-family="Arial, sans-serif">
   <rect width="480" height="320" fill="#f9f7f4"/>
   <rect x="0" y="0" width="480" height="40" fill="#1a1a1a"/>
-  <text x="240" y="26" text-anchor="middle" fill="white" font-size="14" font-weight="bold">STEP 4 — Install Main Carrying Beams</text>
-  <text x="100" y="62" text-anchor="middle" fill="#555" font-size="11" font-style="italic">Side view</text>
-  <text x="340" y="62" text-anchor="middle" fill="#555" font-size="11" font-style="italic">Beam cross-section</text>
-  <rect x="60" y="75" width="30" height="180" fill="#8B6914" rx="3"/>
-  <rect x="200" y="75" width="30" height="180" fill="#8B6914" rx="3"/>
-  <rect x="55" y="72" width="180" height="18" fill="#a0720a" rx="2"/>
-  <rect x="55" y="91" width="180" height="18" fill="#c4972a" rx="2"/>
-  <text x="145" y="86" text-anchor="middle" fill="white" font-size="9" font-weight="bold">2×8</text>
-  <text x="145" y="105" text-anchor="middle" fill="white" font-size="9" font-weight="bold">2×8</text>
-  <circle cx="78" cy="100" r="5" fill="#555" stroke="#333" stroke-width="1"/>
-  <circle cx="78" cy="120" r="5" fill="#555" stroke="#333" stroke-width="1"/>
-  <circle cx="212" cy="100" r="5" fill="#555" stroke="#333" stroke-width="1"/>
-  <circle cx="212" cy="120" r="5" fill="#555" stroke="#333" stroke-width="1"/>
-  <text x="145" y="155" text-anchor="middle" fill="#c0392b" font-size="10">● = 3/8" carriage bolt</text>
-  <text x="145" y="168" text-anchor="middle" fill="#c0392b" font-size="10">min 2 per post</text>
-  <line x1="265" y1="55" x2="265" y2="260" stroke="#ccc" stroke-width="1"/>
-  <rect x="295" y="100" width="40" height="100" fill="#a0720a" rx="2"/>
-  <rect x="335" y="100" width="40" height="100" fill="#c4972a" rx="2"/>
-  <text x="315" y="158" text-anchor="middle" fill="white" font-size="10" font-weight="bold">2×8</text>
-  <text x="355" y="158" text-anchor="middle" fill="white" font-size="10" font-weight="bold">2×8</text>
-  <line x1="280" y1="140" x2="395" y2="140" stroke="#555" stroke-width="2.5"/>
-  <circle cx="280" cy="140" r="5" fill="#555"/>
-  <circle cx="395" cy="140" r="7" fill="none" stroke="#555" stroke-width="2"/>
-  <text x="410" y="143" fill="#333" font-size="9">nut +</text>
-  <text x="410" y="154" fill="#333" font-size="9">washer</text>
-  <rect x="40" y="268" width="400" height="38" fill="#e8f4e8" rx="4" stroke="#2c5f2e" stroke-width="1"/>
-  <text x="240" y="282" text-anchor="middle" fill="#1a3d1b" font-size="11" font-weight="bold">Get a helper for lifting the beam onto the posts</text>
-  <text x="240" y="298" text-anchor="middle" fill="#1a3d1b" font-size="10">Clamp in place and check level before drilling bolt holes</text>
+  <text x="240" y="26" text-anchor="middle" fill="white" font-size="14" font-weight="bold">STEP 4 — Rim Joists &amp; Interior Joists</text>
+
+  <!-- Left panel label -->
+  <text x="118" y="58" text-anchor="middle" fill="#555" font-size="11" font-style="italic">Cross-section at post</text>
+
+  <!-- 4x4 post -->
+  <rect x="60" y="70" width="44" height="44" fill="#8B6914" rx="2"/>
+  <text x="82" y="97" text-anchor="middle" fill="white" font-size="8" font-weight="bold">4×4</text>
+
+  <!-- Rim joist bolted to side of post -->
+  <rect x="104" y="72" width="18" height="40" fill="#c4972a" rx="2"/>
+  <text x="113" y="96" text-anchor="middle" fill="white" font-size="8" font-weight="bold" transform="rotate(-90,113,92)">2×6</text>
+
+  <!-- Carriage bolt through joist + post -->
+  <line x1="100" y1="92" x2="60" y2="92" stroke="#555" stroke-width="2.5"/>
+  <circle cx="122" cy="92" r="4" fill="none" stroke="#555" stroke-width="2"/>
+  <text x="132" y="88" fill="#333" font-size="9">6" carriage bolt</text>
+  <text x="132" y="100" fill="#333" font-size="9">+ washer &amp; nut</text>
+  <text x="132" y="115" fill="#c0392b" font-size="9">min 2 per post</text>
+
+  <!-- Divider -->
+  <line x1="240" y1="50" x2="240" y2="270" stroke="#ccc" stroke-width="1"/>
+
+  <!-- Right panel label -->
+  <text x="360" y="58" text-anchor="middle" fill="#555" font-size="11" font-style="italic">Top-down view</text>
+
+  <!-- Deck frame outline (rim joists) -->
+  <rect x="258" y="68" width="200" height="170" fill="#ddd" rx="2" stroke="#8B6914" stroke-width="8"/>
+
+  <!-- Corner posts -->
+  <rect x="248" y="58" width="20" height="20" fill="#2c5f2e" rx="2"/>
+  <rect x="438" y="58" width="20" height="20" fill="#2c5f2e" rx="2"/>
+  <rect x="248" y="228" width="20" height="20" fill="#2c5f2e" rx="2"/>
+  <rect x="438" y="228" width="20" height="20" fill="#2c5f2e" rx="2"/>
+
+  <!-- Interior joists -->
+  <line x1="298" y1="68" x2="298" y2="238" stroke="#c4972a" stroke-width="7"/>
+  <line x1="338" y1="68" x2="338" y2="238" stroke="#c4972a" stroke-width="7"/>
+  <line x1="378" y1="68" x2="378" y2="238" stroke="#c4972a" stroke-width="7"/>
+  <line x1="418" y1="68" x2="418" y2="238" stroke="#c4972a" stroke-width="7"/>
+  <line x1="458" y1="68" x2="458" y2="238" stroke="#c4972a" stroke-width="7"/>
+
+  <!-- Joist hangers -->
+  <rect x="291" y="65" width="14" height="8" fill="#c0392b" rx="1"/>
+  <rect x="331" y="65" width="14" height="8" fill="#c0392b" rx="1"/>
+  <rect x="371" y="65" width="14" height="8" fill="#c0392b" rx="1"/>
+  <rect x="411" y="65" width="14" height="8" fill="#c0392b" rx="1"/>
+  <rect x="451" y="65" width="14" height="8" fill="#c0392b" rx="1"/>
+  <rect x="291" y="235" width="14" height="8" fill="#c0392b" rx="1"/>
+  <rect x="331" y="235" width="14" height="8" fill="#c0392b" rx="1"/>
+  <rect x="371" y="235" width="14" height="8" fill="#c0392b" rx="1"/>
+  <rect x="411" y="235" width="14" height="8" fill="#c0392b" rx="1"/>
+  <rect x="451" y="235" width="14" height="8" fill="#c0392b" rx="1"/>
+
+  <!-- 16" OC label -->
+  <line x1="258" y1="255" x2="298" y2="255" stroke="#555" stroke-width="1" marker-start="url(#arr4)" marker-end="url(#arr4)"/>
+  <text x="278" y="268" text-anchor="middle" fill="#333" font-size="10">16" OC</text>
+
+  <!-- Legend -->
+  <rect x="248" y="282" width="12" height="8" fill="#c0392b" rx="1"/>
+  <text x="266" y="290" fill="#c0392b" font-size="10">= Simpson joist hanger (fill every nail hole)</text>
+
+  <defs>
+    <marker id="arr4" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#555"/>
+    </marker>
+  </defs>
 </svg>
