@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300" font-family="Arial, sans-serif">
+  <rect width="480" height="300" fill="#f9f7f4"/>
+  <rect x="0" y="0" width="480" height="40" fill="#1a1a1a"/>
+  <text x="240" y="26" text-anchor="middle" fill="white" font-size="14" font-weight="bold">STEP 6 — Diagonal Knee Bracing</text>
+  <text x="240" y="56" text-anchor="middle" fill="#555" font-size="11" font-style="italic">Side view — below deck</text>
+  <rect x="70" y="70" width="340" height="18" fill="#a0720a" rx="2"/>
+  <text x="240" y="84" text-anchor="middle" fill="white" font-size="10" font-weight="bold">BEAM (2×8)</text>
+  <rect x="70" y="88" width="28" height="160" fill="#8B6914" rx="2"/>
+  <rect x="382" y="88" width="28" height="160" fill="#8B6914" rx="2"/>
+  <line x1="98" y1="200" x2="225" y2="88" stroke="#c4972a" stroke-width="12" stroke-linecap="round"/>
+  <line x1="382" y1="200" x2="255" y2="88" stroke="#c4972a" stroke-width="12" stroke-linecap="round"/>
+  <text x="148" y="160" fill="#fff" font-size="10" font-weight="bold" transform="rotate(-43,148,160)">2×4 brace</text>
+  <text x="332" y="160" fill="#fff" font-size="10" font-weight="bold" transform="rotate(43,332,160)">2×4 brace</text>
+  <text x="136" y="210" fill="#c0392b" font-size="10">45°</text>
+  <line x1="140" y1="182" x2="200" y2="230" stroke="#555" stroke-width="1"/>
+  <text x="200" y="243" fill="#555" font-size="10">3" structural screws</text>
+  <text x="200" y="255" fill="#555" font-size="10">×3 per end</text>
+  <rect x="60" y="248" width="360" height="8" fill="#7a5c2e" rx="2"/>
+  <rect x="60" y="278" width="360" height="18" fill="#fff3cd" rx="3" stroke="#f0ad4e" stroke-width="1"/>
+  <text x="240" y="291" text-anchor="middle" fill="#7d4e00" font-size="10" font-weight="bold">Prevents racking — do not skip this step</text>
+</svg>

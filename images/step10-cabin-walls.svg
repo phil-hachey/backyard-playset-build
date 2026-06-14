@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 310" width="480" height="310" font-family="Arial, sans-serif">
+  <rect width="480" height="310" fill="#f9f7f4"/>
+  <rect x="0" y="0" width="480" height="40" fill="#1a1a1a"/>
+  <text x="240" y="26" text-anchor="middle" fill="white" font-size="14" font-weight="bold">STEP 10 — Frame Cabin Walls</text>
+  <text x="240" y="56" text-anchor="middle" fill="#555" font-size="11" font-style="italic">Wall frame — build flat on deck, then tilt up</text>
+  <rect x="60" y="250" width="360" height="14" fill="#a0720a" rx="2"/>
+  <text x="240" y="261" text-anchor="middle" fill="white" font-size="9">BOTTOM PLATE (2×4)</text>
+  <rect x="60" y="70" width="360" height="10" fill="#a0720a" rx="2"/>
+  <rect x="60" y="80" width="360" height="10" fill="#c4972a" rx="2"/>
+  <text x="240" y="78" text-anchor="middle" fill="white" font-size="8">DOUBLE TOP PLATE</text>
+  <rect x="60" y="90" width="14" height="160" fill="#d4a843" rx="1"/>
+  <rect x="110" y="90" width="14" height="160" fill="#d4a843" rx="1"/>
+  <rect x="155" y="90" width="14" height="160" fill="#d4a843" rx="1"/>
+  <rect x="155" y="90" width="90" height="18" fill="#8B6914" rx="1"/>
+  <text x="200" y="102" text-anchor="middle" fill="white" font-size="8">HEADER 2×6</text>
+  <rect x="169" y="108" width="76" height="142" fill="#c8e6c9" opacity="0.5" rx="1"/>
+  <text x="207" y="182" text-anchor="middle" fill="#2c5f2e" font-size="10">DOOR</text>
+  <text x="207" y="195" text-anchor="middle" fill="#2c5f2e" font-size="10">OPENING</text>
+  <rect x="245" y="90" width="14" height="160" fill="#d4a843" rx="1"/>
+  <rect x="280" y="90" width="14" height="160" fill="#d4a843" rx="1"/>
+  <rect x="280" y="90" width="80" height="14" fill="#8B6914" rx="1"/>
+  <rect x="280" y="185" width="80" height="12" fill="#8B6914" rx="1"/>
+  <rect x="294" y="104" width="52" height="81" fill="#bbdefb" opacity="0.7" rx="1"/>
+  <text x="320" y="150" text-anchor="middle" fill="#1565c0" font-size="10">WINDOW</text>
+  <rect x="360" y="90" width="14" height="160" fill="#d4a843" rx="1"/>
+  <rect x="406" y="90" width="14" height="160" fill="#d4a843" rx="1"/>
+  <text x="90" y="175" text-anchor="middle" fill="#7a5c2e" font-size="9">stud</text>
+  <text x="90" y="186" text-anchor="middle" fill="#7a5c2e" font-size="9">2×4</text>
+  <path d="M430,180 Q460,140 430,100" stroke="#c0392b" stroke-width="2" fill="none" marker-end="url(#a10)"/>
+  <text x="455" y="145" fill="#c0392b" font-size="9">tilt</text>
+  <text x="455" y="157" fill="#c0392b" font-size="9">up!</text>
+  <rect x="60" y="278" width="360" height="24" fill="#e8f4e8" rx="4" stroke="#2c5f2e" stroke-width="1"/>
+  <text x="240" y="294" text-anchor="middle" fill="#1a3d1b" font-size="10">Build all walls flat on the deck before tilting up — get a helper</text>
+  <defs><marker id="a10" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#c0392b"/></marker></defs>
+</svg>

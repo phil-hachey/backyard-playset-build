@@ -14,6 +14,8 @@
 
 ### Step 1 · Mark the layout
 
+![Step 1 – Mark the layout](images/step1-mark-layout.svg)
+
 1. Drive a stake at corner A
 2. Measure 10 ft and drive stake at B
 3. Measure 10 ft from A toward D, and 10 ft from B toward C
@@ -25,6 +27,8 @@
 ---
 
 ### Step 2 · Set posts in concrete
+
+![Step 2 – Set posts in concrete](images/step2-set-posts.svg)
 
 1. Add 6" of gravel to the bottom of each hole for drainage
 2. Drop post in hole — do not cut to height yet
@@ -39,6 +43,8 @@
 
 ### Step 3 · Cut posts to height
 
+![Step 3 – Cut posts to height](images/step3-cut-posts.svg)
+
 1. Use a **laser level or water level** to mark the same height on all 4 posts
 2. Double-check all marks before cutting — measure twice
 3. Cut with a circular saw
@@ -52,6 +58,8 @@
 
 ### Step 4 · Install main carrying beams
 
+![Step 4 – Install main carrying beams](images/step4-install-beams.svg)
+
 1. Nail two 2×8s together face-to-face to make each beam
 2. Lift beam onto posts — **get a helper for this step**
 3. Clamp in place and check level
@@ -63,6 +71,8 @@
 
 ### Step 5 · Install rim joists & interior joists
 
+![Step 5 – Rim joists and interior joists](images/step5-rim-joists.svg)
+
 1. Install rim joists on all 4 sides of the beam
 2. Measure diagonals of the frame — **must be equal** to confirm square
 3. Mark joist locations at 16" OC on opposing rim joists
@@ -73,6 +83,8 @@
 ---
 
 ### Step 6 · Install diagonal knee bracing
+
+![Step 6 – Diagonal knee bracing](images/step6-knee-bracing.svg)
 
 1. Cut 2×4 braces at 45° on both ends
 2. Position from mid-post to underside of beam
@@ -88,6 +100,8 @@
 ---
 
 ### Step 7 · Install deck boards
+
+![Step 7 – Install deck boards](images/step7-deck-boards.svg)
 
 1. Start from one edge and work across
 2. Use a 16d nail as a spacer between boards for 1/4" drainage gaps
@@ -106,6 +120,8 @@
 
 ### Steps 8–9 · Railing posts, rails & balusters
 
+![Steps 8–9 – Railing](images/step8-9-railing.svg)
+
 1. Position 4×4 railing post tight against outside of rim joist
 2. Drill 2× 3/8" holes through post and rim joist
 3. Insert carriage bolts, washer, nut — tighten fully, check plumb
@@ -123,6 +139,8 @@
 
 ### Step 10 · Frame cabin walls
 
+![Step 10 – Frame cabin walls](images/step10-cabin-walls.svg)
+
 1. Mark stud locations on top and bottom plates at 16" OC
 2. Nail studs between plates while wall is flat on the deck
 3. Frame door opening: double trimmer studs + header (2×6)
@@ -133,6 +151,8 @@
 ---
 
 ### Step 11 · Install cedar cladding
+
+![Step 11 – Cedar cladding](images/step11-cedar-cladding.svg)
 
 1. **Start at the bottom** and work upward
 2. First board overhangs deck edge by ~1" to act as a drip edge
@@ -149,6 +169,8 @@
 ---
 
 ### Step 12 · Install roof structure & shingles
+
+![Step 12 – Roof structure and shingles](images/step12-roof.svg)
 
 1. Make back wall ~16" taller than front wall to create the 2:12 slope
 2. Cut rafters: 2×4s with a **bird's mouth cut** where they sit on the wall plate
