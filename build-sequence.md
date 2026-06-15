@@ -163,8 +163,8 @@
 
 ![Step 12 – Roof structure and shingles](images/step12-roof.svg)
 
-1. Front and side wall studs are 6 ft — gives ~5'9" interior headroom. Back wall studs cut to ~7'4" (buy 8 ft) — 16" taller than front to create the 2:12 slope
-2. Cut rafters: 2×4s with a **bird's mouth cut** where they sit on the wall plate
+1. Lean-to (shed) roof — all rafters run front-to-back, sloping down from the tall back wall to the short front wall. No ridge board needed.
+2. Cut 2×4 rafters with a **bird's mouth cut** at each end where they sit on the wall plates
 3. Space rafters at 24" OC
 4. Install OSB sheathing — stagger joints, nail every 6" on edges / 12" in field
 5. Install drip edge around perimeter

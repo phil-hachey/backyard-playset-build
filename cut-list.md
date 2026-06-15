@@ -25,7 +25,7 @@ Full lumber and materials list organized by build phase.
 | Item | Size | Qty | Length (ft) | Total Lin Ft | Treatment | Notes |
 |------|------|-----|-------------|--------------|-----------|-------|
 | Rim joists | 2×6 | 4 | 10 | 40 | 🟢 Untreated SPF | Bolt directly to posts. Pick one pair as joist-bearing sides and hang interior joists off those with hangers. |
-| Interior joists | 2×6 | 5 | 9 | 45 | 🟢 Untreated SPF | 16" OC spacing across the deck frame. |
+| Interior joists | 2×6 | 5 | 10 (cut to 9'9") | 50 | 🟢 Untreated SPF | 16" OC spacing across the deck frame. 9'9" = 10 ft minus 1.5" per rim joist. |
 
 ---
 
@@ -64,8 +64,7 @@ Full lumber and materials list organized by build phase.
 
 | Item | Size | Qty | Length (ft) | Total Lin Ft | Treatment | Notes |
 |------|------|-----|-------------|--------------|-----------|-------|
-| Roof rafters | 2×4 | 6 | 8 | 48 | 🟢 Untreated SPF | Bird's mouth cut where they sit on wall plate. 24" OC. |
-| Ridge board | 2×6 | 1 | 10 | 10 | 🟢 Untreated SPF | Runs full length of cabin at peak. |
+| Roof rafters | 2×4 | 6 | 8 | 48 | 🟢 Untreated SPF | Bird's mouth cut where they sit on wall plates. 24" OC. Lean-to style — all rafters run same direction. |
 | Roof sheathing (OSB) | 1/2" OSB | 3 | — | — | ⬜ OSB | Stagger joints. Nail 6" on edges, 12" in field. |
 
 ---
@@ -74,10 +73,10 @@ Full lumber and materials list organized by build phase.
 
 | Item | Size | Qty | Length (ft) | Total Lin Ft | Treatment | Notes |
 |------|------|-----|-------------|--------------|-----------|-------|
-| Climbing wall stringers | 2×6 | 2 | 6 | 12 | 🟢 Untreated SPF | Main side supports at 75° angle, bolted to deck rim. |
-| Climbing wall cross-boards | 2×6 | 6 | 3 | 18 | 🟢 Untreated SPF | Evenly spaced every 10–12". |
-| Slide mounting header | 2×6 | 2 | 3 | 6 | 🟢 Untreated SPF | Header to mount top of slide to deck rim. Follow manufacturer specs. |
-| Ladder stringers (optional) | 2×6 | 2 | 6 | 12 | 🟢 Untreated SPF | Only if adding a standard ladder in addition to climbing wall. |
+| Climbing wall stringers | 2×4 | 2 | 6 | 12 | 🟢 Untreated SPF | Main side supports at 75° angle, bolted to deck rim. |
+| Climbing wall cross-boards | 2×4 | 6 | 3 | 18 | 🟢 Untreated SPF | Evenly spaced every 10–12". |
+| Slide mounting header | 2×4 | 2 | 3 | 6 | 🟢 Untreated SPF | Header to mount top of slide to deck rim. Follow manufacturer specs. |
+| Ladder stringers (optional) | 2×4 | 2 | 6 | 12 | 🟢 Untreated SPF | Only if adding a standard ladder in addition to climbing wall. |
 | Ladder rungs (optional) | 2×4 | 5 | 2 | 10 | 🟢 Untreated SPF | Evenly spaced 10–12" apart. |
 | Bolt-on climbing holds | — | 12 | — | — | 🔵 Purchased | Vary sizes for 7-year-old vs 10-year-old reach. |
 | Slide (purchased) | 9 ft, 35° | 1 | — | — | 🔵 Purchased | Verify manufacturer's deck height compatibility (target 5 ft). |
