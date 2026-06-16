@@ -25,7 +25,7 @@ Full lumber and materials list organized by build phase.
 | Item | Size | Qty | Length (ft) | Total Lin Ft | Treatment | Notes |
 |------|------|-----|-------------|--------------|-----------|-------|
 | Rim joists | 2×6 | 4 | 10 | 40 | 🟢 Untreated SPF | Bolt directly to posts. Pick one pair as joist-bearing sides and hang interior joists off those with hangers. |
-| Interior joists | 2×6 | 5 | 10 (cut to 9'9") | 50 | 🟢 Untreated SPF | 16" OC spacing across the deck frame. 9'9" = 10 ft minus 1.5" per rim joist. |
+| Interior joists | 2×6 | 9 | 10 (cut to 9'9") | 90 | 🟢 Untreated SPF | **12" OC** spacing across the deck frame (upgraded from 16" OC for better load capacity on 10 ft span). 9'9" = 10 ft minus 1.5" per rim joist. |
 
 ---
 
@@ -89,7 +89,7 @@ Full lumber and materials list organized by build phase.
 |------|-----|-------|
 | 3/8" galvanized carriage bolts, 6" | 24 | Rim joist-to-post + railing post connections (1.5" joist + 3.5" post = needs 6") |
 | 3/8" galvanized washers + nuts | 24 | Paired with above |
-| Simpson LUS26 joist hangers | 10 | One per interior joist |
+| Simpson LUS26 joist hangers | 18 | **Updated: 9 interior joists × 2 hangers each** (one per end) |
 | 3" structural screws (exterior) | 200 | General framing + bracing |
 | 1-5/8" deck screws | 300 | Decking + cedar cladding |
 | Precast deck blocks (4×4 notch) | 4 | One per corner post |
